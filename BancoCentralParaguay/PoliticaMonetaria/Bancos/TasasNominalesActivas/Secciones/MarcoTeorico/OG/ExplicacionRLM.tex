@@ -1,0 +1,73 @@
+\subsection{La incidencia de la política monetaria en las tasas activas}
+
+Para entender cómo las decisiones de política monetaria (como cambiar la tasa de referencia o ajustar la cantidad de dinero disponible) afectan las distintas tasas de interés, usaremos la \textit{regresión lineal múltiple}. Esta herramienta ayuda a determinar cuánto contribuye cada factor a los cambios en cada tipo de tasa (como las tasas de consumo o las tasas para tarjetas de crédito).
+
+La ecuación básica que utilizamos puede representarse de la siguiente manera:
+\begin{align*}
+    \text{Tasa} &= \beta_0 
+    + \beta_1(\text{Tasa de referencia}) 
+    + \beta_2(\text{Inflaci\'on}) \\
+    &\quad + \beta_3(\text{Oferta Monetaria}) 
+    + \beta_4(\text{Encaje}) 
+    + \beta_5(\text{PIB})
+    + \varepsilon
+    \end{align*}
+
+\begin{itemize}
+    \item \(\beta_0\) (Intercepto): Es el valor base de la tasa de interés si todos los factores (tasa de referencia, inflación, etc.) fueran cero.
+    \item Coeficientes \((\beta_1, \beta_2, \beta_3, \beta_4, \beta_5)\):
+    \begin{itemize}
+        \item \(\beta_1\): Cambios en la tasa medida cuando la tasa de referencia sube o baja.
+        \item \(\beta_2\): Cambio en la tasa ante variaciones en la inflación.
+        \item \(\beta_3\): Efecto de ajustar la oferta monetaria.
+        \item \(\beta_4\): Cambio en la tasa cuando varía el encaje legal.
+        \item \(\beta_5\): Influencia del PIB (tamaño de la economía) en la tasa.
+    \end{itemize}
+    \item \(\varepsilon\) (Error): Representa otros factores no incluidos en el modelo.
+\end{itemize}
+Ejemplos de cómo se verían cada tasa:
+\begin{align*}
+\text{Tasa comercial} &= \beta_0 
++ \beta_1(\text{Tasa de referencia}) 
++ \beta_2(\text{Inflaci\'on}) \\
+&\quad + \beta_3(\text{Oferta Monetaria}) 
++ \beta_4(\text{Encaje}) 
++ \beta_5(\text{PIB}) 
++ \varepsilon
+\end{align*}
+\begin{align*}
+\text{Tasa de desarrollo} &= \beta_0 
++ \beta_1(\text{Tasa de referencia}) 
++ \beta_2(\text{Inflaci\'on}) \\
+&\quad + \beta_3(\text{Oferta Monetaria}) 
++ \beta_4(\text{Encaje}) 
++ \beta_5(\text{PIB}) 
++ \varepsilon
+\end{align*}
+\begin{align*}
+\text{Tasa de consumo} &= \beta_0 
++ \beta_1(\text{Tasa de referencia}) 
++ \beta_2(\text{Inflaci\'on}) \\
+&\quad + \beta_3(\text{Oferta Monetaria}) 
++ \beta_4(\text{Encaje}) 
++ \beta_5(\text{PIB}) 
++ \varepsilon
+\end{align*}
+\begin{align*}
+\text{Tasas de tarjeta de cr\'edito} &= \beta_0 
++ \beta_1(\text{Tasa de referencia}) 
++ \beta_2(\text{Inflaci\'on}) \\
+&\quad + \beta_3(\text{Oferta Monetaria}) 
++ \beta_4(\text{Encaje}) 
++ \beta_5(\text{PIB}) 
++ \varepsilon
+\end{align*}
+
+
+Para interpretar los resultados:
+- \(R^2\) indica qué porcentaje de la variación en la tasa (por ejemplo, de desarrollo) puede explicar nuestro modelo. Si es 30\%, el modelo explica el 30\% de los cambios en esa tasa.
+- El \(R^2\) ajustado considera el número de factores en el modelo, dando una visión más realista. A veces, agregar muchas variables hace que el \(R^2\) aumente sin que el modelo realmente mejore; el ajustado corrige esto.
+
+La heterocedasticidad se refiere a la distribución irregular de los errores \(\varepsilon\). Idealmente, los residuos deberían tener una variabilidad constante, pero si esta varía según el nivel de las predicciones, se dice que hay heterocedasticidad. Esto puede afectar la precisión del modelo.
+
+El valor p (\(p\)-valor) mide la probabilidad de que la relación observada entre las variables sea sólo una coincidencia. Un valor p menor a 0.05 indica que la relación es probablemente real y no producto del azar, mientras que un valor p alto sugiere que la relación podría no ser significativa.

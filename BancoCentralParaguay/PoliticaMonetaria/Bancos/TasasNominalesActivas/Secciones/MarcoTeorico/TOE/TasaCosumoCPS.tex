@@ -1,0 +1,83 @@
+\subsection{Comportamiento de las tasas y su correlación con las políticas aplicadas}
+\subsubsection{Correlacion de Pearson y Spearman en las tasas de consumo}
+
+\paragraph{Correlación de Pearson}
+La correlación de Pearson es una medida que nos ayuda a entender la relación lineal entre dos variables, en este caso, entre la política monetaria y la tasa de consumo; mide si dos cosas se mueven juntas de forma lineal, es decir, en una línea. 
+
+\begin{itemize}
+    \item \(X_i\) y \(Y_i\): Representan los valores individuales de Política Monetaria y Tasa de Consumo en diferentes momentos.
+    \item \(\bar{X}\) y \(\bar{Y}\): Son los promedios de las variables Política Monetaria y Tasa de Consumo, respectivamente.
+    \item El coeficiente de correlación de Pearson (\(r\)) se calcula con la fórmula:
+    \[
+    r = \frac{\sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum_{i=1}^n (x_i - \bar{x})^2 \sum_{i=1}^n (y_i - \bar{y})^2}}
+    \]
+\end{itemize}
+    
+\textbf{Interpretación de \(r\):} 
+    
+La interpretación de \(r\) varía dependiendo de su valor, y puede clasificarse de la siguiente manera:
+    \begin{itemize}
+        \item \(r > 0\): Positivo y cercano a 1, indica que ambas variables tienden a aumentar juntas.
+        \item \(r < 0\): Negativo y cercano a -1, sugiere que a medida que una variable sube, la otra tiende a bajar.
+        \item \(r \approx 0\): Indica una relación débil o inexistente entre las variables.
+    \end{itemize}
+
+
+Imagina la relación entre tiempo de ejercicio y nivel de energía. Si más ejercicio significa más energía, la correlación de Pearson sería positiva y lineal: a medida que una variable sube, la otra también sube en proporción.
+
+En este caso, nos dice si hay una relación clara entre la política monetaria (como promedio de variables como tasas, inflación, PIB, etc.) y la tasa de consumo. Pearson no solo muestra si se mueven juntas, sino en qué dirección (si ambas suben, o si una sube y otra baja). 
+
+Utilizamos la fórmula de Pearson para observar si existe una conexión significativa entre estas variables y, si es así, en qué dirección. En este análisis, definimos  como la Política Monetaria (promedio de las variables: tasa de referencia, inflación, PIB, encaje y oferta monetaria) y  como la Tasa de Consumo. La fórmula general de Pearson es:
+
+
+\begin{figure}[ht] % 'h' indica que la figura estará aquí en la posición donde se inserta, en este caso debajo
+    \centering  % Centra la iamgen
+    \includegraphics[scale=0.7]{Imagenes/CorrelacionPTConsumo.png}
+    \caption{Correlación de Pearson en cuanto a política monetaria y las tasas de consumo}
+    \label{fig:CorrelacionPearsonTasaConsumo(2011/2023)} % Etiqueta para referencias cruzadas
+\end{figure}
+
+
+
+Al observar el gráfico~\ref{fig:CorrelacionPearsonTasaConsumo(2011/2023)} el cual corresponde a la formula Pearson, vemos puntos azules representando los valores de política monetaria y tasa de consumo en distintos momentos, y una línea roja que indica la tendencia lineal, vemos una ligera inclinación positiva en la línea. Esto significa que existe una relación positiva, aunque débil, entre ambas variables: cuando la política monetaria aumenta, la tasa de consumo también tiende a subir ligeramente. 
+
+Sin embargo, el valor de la correlación de Pearson en este análisis es de \(r = 0.13\), lo que indica que esta relación es bastante leve y no muy significativa. Este resultado sugiere que la política monetaria podría no ser un factor dominante en la variación de la tasa de consumo.
+
+% Spearman
+\paragraph{La Correlación de Spearman}
+
+La correlación de Spearman es una medida no paramétrica que evalúa la relación entre dos variables, en este caso, la política monetaria y la tasa de consumo, basándose en el rango de los datos en lugar de sus valores exactos. A diferencia de Pearson, Spearman no asume una relación lineal; en cambio, se centra en cómo los datos se ordenan, siendo útil para identificar relaciones monotónicas, donde los valores de una variable tienden a aumentar o disminuir de manera consistente a medida que los valores de la otra también cambian. Mide si dos variables se mueven juntas en la misma dirección, pero sin preocuparse por cuánto cambian exactamente. 
+
+Por ejemplo, si la política monetaria sube y la tasa de consumo también sube (o baja) de forma constante, Spearman lo detecta, sin importar la magnitud del cambio.
+
+\textbf{Ejemplos de cómo funciona:}
+\begin{itemize}
+    \item \textbf{Clima y ventas de helado:} Supongamos que a medida que la temperatura sube, las ventas de helado también suben. La correlación de Spearman confirmaría esta relación porque ambas suben juntas, sin preocuparse por el tamaño exacto del cambio.
+    \item \textbf{Tiempo dedicado al estudio y notas:} Si vemos que mientras más tiempo estudia alguien, mayor es su calificación, entonces Spearman vería esa relación. Solo importa que ambos se ordenen de manera similar (más tiempo, mejores notas).
+\end{itemize}
+
+En este análisis, definimos la Política Monetaria como el promedio de variables como la tasa de referencia, inflación, PIB, encaje y oferta monetaria, y la Tasa de Consumo como el comportamiento del consumo a lo largo del tiempo. 
+
+La fórmula de Spearman es:
+\[
+r_s = 1 - \frac{6 \sum d_i^2}{n(n^2 - 1)}
+\]
+Donde:
+\begin{itemize}
+    \item \(d_i\): Es la diferencia entre los rangos de cada par de observaciones en las variables.
+    \item \(n\): Es el número total de pares de datos.
+\end{itemize}
+
+La correlación de Spearman nos ayuda a detectar una relación ascendente o descendente consistente, sin requerir que sea lineal.
+
+\begin{figure}[ht] % 'h' indica que la figura estará aquí en la posición donde se inserta, en este caso debajo
+    \centering  % Centra la imagen
+    \includegraphics[scale=0.7]{Imagenes/SpearmanTConsumo.png} % Cambia el nombre del archivo según corresponda
+    \caption{Correlación de Spearman en cuanto a política monetaria y las tasas de consumo}
+    \label{fig:CorrelacionSpearmanTasaConsumo(2011/2023)} % Etiqueta para referencias cruzadas
+\end{figure}
+Al observar el gráfico~\ref{fig:CorrelacionSpearmanTasaConsumo(2011/2023)} de la correlación de Spearman, vemos puntos verdes representando los valores de política monetaria y tasa de consumo en diferentes momentos, con una línea de tendencia naranja que refleja la relación entre las dos variables de forma no lineal. Esta línea de tendencia sugiere que existe una ligera relación entre política monetaria y tasa de consumo, con una leve forma de "curva" que indica una posible variación en cómo la política monetaria afecta el consumo a lo largo del tiempo.
+
+El coeficiente de Spearman calculado es 0.03, indicando una correlación extremadamente baja y casi nula entre ambas variables. Esto sugiere que, aunque existe una relación leve, no es lo suficientemente significativa como para concluir que la política monetaria influye de manera consistente en la tasa de consumo en Paraguay.
+
+Al analizar las relaciones, Spearman permite ver tendencias generales, mientras que Pearson mide la fuerza y dirección del cambio, ayudando a evaluar el efecto de las políticas con mayor precisión. Los hallazgos destacan el rol de la política monetaria como herramienta clave para influir en el consumo, la inflación y el crecimiento económico en Paraguay. Sin embargo, se sugiere que su impacto en el consumo podría ser indirecto, posiblemente limitado por factores externos más relevantes. Esto implica que, aunque el Banco Central ajuste las políticas monetarias, su influencia directa sobre el consumo podría ser menor de lo esperado, señalando la necesidad de considerar otros factores para comprender plenamente las variaciones en la tasa de consumo.

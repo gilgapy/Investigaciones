@@ -1,0 +1,28 @@
+% Configuración del espaciado
+\doublespacing  % Doble espacio según APA
+
+% Configuración de encabezados
+\setlength{\headheight}{15.71667pt}     % Altura mínima sugerida
+\pagestyle{fancy}   % Ayuda a personalizar el encabezado y pie de pagina
+\fancyhead[C]{}    % Nombre en el centro del encabezado
+\fancyhead[R]{\thepage}
+\fancyhead[L]{}
+\fancyfoot[L]{}    % Texto en el lado izquierdo del pie de página
+\fancyfoot[C]{Página \thepage\ de \pageref{LastPage}}   % Paginación central
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{1.27cm} % Sangria en la primera linea de cada parrafo
+
+\titleformat{\section}
+  {\normalfont\bfseries\centering}{\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\normalfont\bfseries\flushleft}{\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\normalfont\bfseries\itshape\flushleft}{\thesubsubsection}{1em}{}
+
+\titleformat{\paragraph}[hang]
+  {\normalfont\bfseries\itshape}{\theparagraph}{1em}{}

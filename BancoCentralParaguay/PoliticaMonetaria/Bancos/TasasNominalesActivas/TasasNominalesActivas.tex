@@ -1,0 +1,91 @@
+\documentclass[12pt]{article}
+\input{Preambulo/Paquetes.tex} % Paquetes esenciales para la estructura del documento
+\input{Preambulo/APA7E.tex} % Configuracion para normas apa 7 edición 
+
+\hypersetup{
+    pdfauthor={Johnny Leonardo Oviedo Samudio}, % Autor
+    pdftitle={Incidencia de la Política Monetaria en las Tasas de Interés Bancarias}, % Título
+    pdfsubject={Tasas nominales activas en Paraguay (2011-2023)}, % Tema
+    pdfkeywords={Política Monetaria, Tasas de Interés, Paraguay, Economía}, % Palabras clave
+    pdfproducer={LaTeX}, % Productor del documento
+    pdfcreator={pdflatex}, % Generador del PDF
+    pdflang={es}
+    }
+
+
+\begin{document} % Inicio del contenido del documento
+\titleformat{\paragraph}[hang]{\bfseries\normalsize}{\theparagraph}{1em}{} % Agrega un titulo 4
+\setcounter{secnumdepth}{4} % Numeración de secciones
+\renewcommand{\figurename}{Gráfico} % Para que el nombre sea grafico en vez de figura
+
+%% Comandos  para automatizar
+\newcommand{\titulo}{Incidencia de la evolución de la Política Monetaria en las Tasas de Interés Bancarias activas nominales en Paraguay
+
+(2011-2023)} % todo lo que este escrito con el comando \titulo aparecera con ese nombre
+\newcommand{\autor}{
+    \vspace{1em} % Añade un pequeño espacio antes del bloque
+    \hfill % Alinea todo el contenido a la derecha
+    \begin{minipage}{0.9\textwidth} % Controla el ancho del bloque de texto
+        \raggedleft % Alinea el texto dentro de este bloque a la derecha
+        \textbf{Responsables:} \\[0.5em]
+        Asesor Metodológico: Prof. Mag. Claudio Quintana \\[0.2em]
+        Asesor de Contenido: Prof. Mag. Susana Auxiliadora Ortigoza \\[0.2em]
+        Autor: Univ. Johnny Leonardo Oviedo Samudio
+        \vspace{15em}
+    \end{minipage}
+}
+
+
+
+% Título
+\title{\textbf{\titulo}}
+
+\author{\autor}
+
+\maketitle
+\clearpage % Salto de pagina
+\tableofcontents % Genera la tabla de contenido
+
+% Secciones del documento
+\clearpage
+    \input{Secciones/Contexto_Realidad_Local_regional_nacional.tex} 
+\clearpage
+    \input{Secciones/Ambito_de_estudio.tex} 
+\clearpage
+    \input{Secciones/Antecedentes.tex} 
+\clearpage
+    \input{Secciones/Planteamiento.tex}
+\clearpage
+    \input{Secciones/Formulación_del_problema.tex}
+\clearpage
+    \input{Secciones/Justificación.tex}
+    \input{Secciones/Objetivos.tex}
+\clearpage
+    \input{Secciones/Hipotesis.tex}
+
+% Marco teorico completo
+\clearpage
+\input{Secciones/MarcoTeorico/POE/ResumenGlobal.tex} % Primer Objetivo Especifico (POE)
+\input{Secciones/MarcoTeorico/SOE/ResumenGlobalSOE.tex} % Segundo Objetivo Especifico (SOE)
+\input{Secciones/MarcoTeorico/TOE/ResumenGlobalTOE.tex} % Tercer Objetivo especifico (TOE)
+\input{Secciones/MarcoTeorico/OG/ResumenGlobalOG.tex} % Objetivo General
+\input{Secciones/MarcoTeorico/Conclusion.tex} % Conclusión del marco teorico
+\clearpage                                                              
+\input{Secciones/MarcoMetologico/ResumenGlobalMM.tex} % Metodo de investigación 
+\clearpage
+\input{Secciones/Cronograma.tex} % Cronograma
+\clearpage
+\printbibliography[heading=bibintoc]  % Genera las referencias bibliográficas
+\clearpage
+\input{Secciones/Contribuciones.tex} % Contribuciones
+
+
+
+
+\clearpage
+
+
+% Referencias
+
+
+\end{document} % Final del documento
