@@ -1,0 +1,392 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.8)  14 DEC 2024 11:11
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex
+(/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:2: Undefined control sequence.
+l.2 \doublespacing
+                    % Doble espacio según APA
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:5: Undefined control sequence.
+l.5 \titleformat
+                {\section}{\bfseries\large}{\thesection.}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:5: Undefined control sequence.
+l.5 \titleformat{\section
+                         }{\bfseries\large}{\thesection.}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:5: Undefined control sequence.
+l.5 \titleformat{\section}{\bfseries\large
+                                          }{\thesection.}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:5: Undefined control sequence.
+l.5 ...rmat{\section}{\bfseries\large}{\thesection
+                                                  .}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:5: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...mat{\section}{\bfseries\large}{\thesection.
+                                                  }{1em}{}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no . in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no m in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:6: Undefined control sequence.
+l.6 \titleformat
+                {\subsection}{\bfseries\normalsize}{\thesubsection.}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:6: Undefined control sequence.
+l.6 \titleformat{\subsection
+                            }{\bfseries\normalsize}{\thesubsection.}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:6: LaTeX Error: The font size command \normalsize is not defined:
+               there is probably something wrong with the class file.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.6 \titleformat{\subsection}{\bfseries\normalsize
+                                                  }{\thesubsection.}{1em}{}
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:6: Undefined control sequence.
+l.6 ...ction}{\bfseries\normalsize}{\thesubsection
+                                                  .}{1em}{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no . in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no m in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 5--7
+[]
+ []
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:11: Undefined control sequence.
+<argument> \undefinedpagestyle 
+                               
+l.11 \pagestyle{fancy}
+                         % Ayuda a personalizar el encabezado y pie de pagina
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:12: Undefined control sequence.
+l.12 \fancyhead
+               [C]{Johnny Oviedo}    % Nombre en el centro del encabezado
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:12: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.12 \fancyhead[
+                C]{Johnny Oviedo}    % Nombre en el centro del encabezado
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no C in font nullfont!
+Missing character: There is no ] in font nullfont!
+Missing character: There is no J in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no O in font nullfont!
+Missing character: There is no v in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no o in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:13: Undefined control sequence.
+l.13 \fancyhead
+               [R]{\DTMsetstyle{ddmmyyyy}\fecha} % Fecha en el lado derecho
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no R in font nullfont!
+Missing character: There is no ] in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:13: Undefined control sequence.
+l.13 \fancyhead[R]{\DTMsetstyle
+                               {ddmmyyyy}\fecha} % Fecha en el lado derecho
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no d in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no y in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:13: Undefined control sequence.
+l.13 \fancyhead[R]{\DTMsetstyle{ddmmyyyy}\fecha
+                                               } % Fecha en el lado derecho
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:14: Undefined control sequence.
+l.14 \fancyhead
+               [L]{}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no L in font nullfont!
+Missing character: There is no ] in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:15: Undefined control sequence.
+l.15 \fancyfoot
+               [L]{\small Tasas nominales activas}    % Texto en el lado izq...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no L in font nullfont!
+Missing character: There is no ] in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:15: Undefined control sequence.
+l.15 \fancyfoot[L]{\small
+                          Tasas nominales activas}    % Texto en el lado izq...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no T in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no v in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no s in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:16: Undefined control sequence.
+l.16 \fancyfoot
+               [C]{Página \thepage\ de \pageref{LastPage}}   % Paginación ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no C in font nullfont!
+Missing character: There is no ] in font nullfont!
+Missing character: There is no P in font nullfont!
+LaTeX Font Info:    Trying to load font information for +cmr on input line 16.
+LaTeX Font Info:    No file cmr.fd. on input line 16.
+
+LaTeX Font Warning: Font shape `/cmr/m/n' undefined
+(Font)              using `/cmr/m/n' instead on input line 16.
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:16: Corrupted NFSS tables.
+wrong@fontshape ...message {Corrupted NFSS tables}
+                                                  error@fontshape else let f...
+l.16 \fancyfoot[C]{Pá
+                      gina \thepage\ de \pageref{LastPage}}   % Paginación ...
+This error message was generated by an \errmessage
+command, so I can't give any explicit help.
+Pretend that you're Hercule Poirot: Examine all clues,
+and deduce the truth by order and method.
+
+
+LaTeX Font Warning: Font shape `/cmr/m/n' undefined
+(Font)              using `OT1/cmr/m/n' instead on input line 16.
+
+Missing character: There is no g in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no a in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:16: Undefined control sequence.
+l.16 \fancyfoot[C]{Página \thepage
+                                   \ de \pageref{LastPage}}   % Paginación ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:16: Undefined control sequence.
+<write> ... Reference `LastPage' on page \thepage 
+                                                  \space undefined\on@line .
+l.16 ...C]{Página \thepage\ de \pageref{LastPage}
+                                                  }   % Paginación central
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+LaTeX Warning: Reference `LastPage' on page  undefined on input line 16.
+
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:17: LaTeX Error: Command \headrulewidth undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17 \renewcommand{\headrulewidth}
+                                  {0.5pt}    % Grosor de la línea del encab...
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+/Users/johnnyoviedo/Documents/Proyectos/Latex/Tasas_Nominales/Preambulo/APA7E.tex:18: LaTeX Error: Command \footrulewidth undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.18 \renewcommand{\footrulewidth}
+                                  {0.5pt}    % Grosor de la línea del pie d...
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 12--19
+[]
+ []
+
+
+Overfull \hbox (10.00003pt too wide) in paragraph at lines 12--19
+\/cmr/m/n/10 ^^Sa
+ []
+
+
+Overfull \hbox (10.86105pt too wide) in paragraph at lines 12--19
+[]
+ []
+
+(/usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2024/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count188
+\c@section=\count189
+\c@subsection=\count190
+\c@subsubsection=\count191
+\c@paragraph=\count192
+\c@subparagraph=\count193
+\c@figure=\count194
+\c@table=\count195
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+ [1{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]))
+! Emergency stop.
+<*> ...s/Latex/Tasas_Nominales/Preambulo/APA7E.tex
+                                                  
+*** (job aborted, no legal \end found)
+
+ 
+Here is how much of TeX's memory you used:
+ 243 strings out of 474116
+ 3160 string characters out of 5743682
+ 1925187 words of memory out of 5000000
+ 22690 multiletter control sequences out of 15000+600000
+ 558675 words of font info for 38 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 39i,5n,38p,270b,119s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, no output PDF file produced!
