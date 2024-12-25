@@ -1,0 +1,1 @@
+Aquí estan todos los comandos utilizados para realizar el grafico de los comportamientos, correlaciones y regresiones lineales multiples. Espero entiendan que todo esto lo hice directamente desde RStudio, por lo que en el momento que pueda integrar existosamente R a VSCode, estare ordenando y modificando los comandos para mejor organización y lectura
