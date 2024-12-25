@@ -1,8 +1,8 @@
-PWD /Users/johnnyoviedo/Documents/Investigaciones/TasasNominalesActivas
+PWD /Users/johnnyoviedo/Documents/Investigaciones/BancoCentralParaguay/PoliticaMonetaria/Bancos/TasasNominalesActivas
 INPUT /usr/local/texlive/2024/texmf.cnf
 INPUT /usr/local/texlive/2024/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /Users/johnnyoviedo/Documents/Investigaciones/TasasNominalesActivas/TasasNominalesActivas.tex
+INPUT /Users/johnnyoviedo/Documents/Investigaciones/BancoCentralParaguay/PoliticaMonetaria/Bancos/TasasNominalesActivas/TasasNominalesActivas.tex
 OUTPUT TasasNominalesActivas.log
 INPUT /usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
