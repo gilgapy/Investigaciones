@@ -1,0 +1,19 @@
+\pagestyle{fancy}   % Activa estilo personalizado para encabezados y pies de página.
+\fancyhf{}          % Limpia configuraciones previas de encabezados y pies.
+\fancyfoot[R]{\thepage} % Número de página en el pie derecho.
+\setlength{\headheight}{15.71667pt} % Ajusta la altura del encabezado.
+\setcounter{secnumdepth}{4} % Numeración de secciones
+
+\setlength{\parindent}{1.27cm} % Sangría estándar para la primera línea de cada párrafo.
+
+\titleformat{\section}
+  {\normalfont\bfseries\centering}{\thesection}{1em}{} % Formato centrado y en negrita para secciones.
+
+\titleformat{\subsection}
+  {\normalfont\bfseries\flushleft}{\thesubsection}{1em}{} % Sub-secciones alineadas a la izquierda.
+
+\titleformat{\subsubsection}
+  {\normalfont\bfseries\itshape\flushleft}{\thesubsubsection}{1em}{} % Sub-subsecciones en cursiva y alineadas a la izquierda.
+
+\titleformat{\paragraph}[hang]
+  {\normalfont\bfseries\itshape}{\theparagraph}{1em}{} % Párrafos encabezados en estilo colgante y cursiva.
