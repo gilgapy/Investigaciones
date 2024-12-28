@@ -1,0 +1,2183 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{barreto_chung2024_p15}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b0f66bef7cc1e16d53c81ee191b1fc98}{%
+           family={Barreto},
+           familyi={B\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd8b08a86da1bd5b65be2b54ddae7e95}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{fullhash}{caf04a366096149527406c7b452f6ad9}
+      \strng{bibnamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authorbibnamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authornamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authorfullhash}{caf04a366096149527406c7b452f6ad9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economía Regional y Desarrollo Social}
+      \field{title}{{Inclusión financiera y acceso al crédito en países en desarrollo}}
+      \field{year}{2024}
+      \field{pages}{15}
+      \range{pages}{1}
+      \keyw{Inclusión financiera,Políticas públicas,Tasas de interés,Captación de depósitos}
+    \endentry
+    \entry{bcp2020_p14}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=870bdaa9db65e784f40c7af06d1ee31c}{%
+           family={BCP},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{fullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{bibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorbibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authornamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorfullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Capital Bancario y Solvencia Financiera}}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \field{pages}{14}
+      \range{pages}{1}
+      \keyw{Capital bancario,Basilea III,Paraguay}
+    \endentry
+    \entry{bcp2020_p18}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=870bdaa9db65e784f40c7af06d1ee31c}{%
+           family={BCP},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{fullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{bibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorbibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authornamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorfullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Capital Bancario y Solvencia Financiera}}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \field{pages}{18}
+      \range{pages}{1}
+      \keyw{Capital bancario,Contagio financiero,Paraguay}
+    \endentry
+    \entry{boccia-galiano2024_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=06516a122f842948c5f8c1c1bf1935de}{%
+           family={Boccia-Galiano},
+           familyi={B\bibinithyphendelim G\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{fullhash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{bibnamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authorbibnamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authornamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authorfullhash}{06516a122f842948c5f8c1c1bf1935de}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Determinantes Macroeconómicos en la Economía Paraguaya}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Paraguay,Determinantes macroeconómicos,PIB,Gasto social}
+    \endentry
+    \entry{abccolor2019_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Flexibilización del encaje legal para sectores productivos}}
+      \field{year}{2019}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Encaje legal,Sectores productivos,Paraguay}
+    \endentry
+    \entry{abccolor2023_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Aumento de capital bancario en Paraguay para 2023}}
+      \field{year}{2023}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Capital bancario,IPC,Paraguay}
+    \endentry
+    \entry{abccolor2024_p2}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{3}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Reajuste de capital bancario para 2024}}
+      \field{year}{2024}
+      \field{pages}{2}
+      \range{pages}{1}
+      \keyw{Capital bancario,Ajuste anual,Paraguay}
+    \endentry
+    \entry{repositorio_bcp2011_p6}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {BCP}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{1}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Modificación de las Normas de Clasificación de Activos y Riesgos Crediticios}}
+      \field{type}{techreport}
+      \field{year}{2011}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Riesgos crediticios,Clasificación de activos,Regulación financiera}
+    \endentry
+    \entry{berke2022_p2}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {berke.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{2}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Transparencia Informativa para Otorgantes de Créditos}}
+      \field{type}{techreport}
+      \field{year}{2022}
+      \field{pages}{2}
+      \range{pages}{1}
+      \keyw{Transparencia,Otorgantes de créditos,Protección al consumidor}
+    \endentry
+    \entry{baselegal2023_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {baselegal.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{3}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Burós de Información Crediticia}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Burós de crédito,Protección de datos,Sistema financiero}
+    \endentry
+    \entry{repositorio_bcp2023_p10}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {repositorio.bcp.gov.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{4}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de los Sistemas de Pagos del Paraguay (SIPAP)}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{10}
+      \range{pages}{1}
+      \keyw{SIPAP,Modernización,Inclusión financiera}
+    \endentry
+    \entry{baselegal2023_p1}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {baselegal.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{5}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Tasas de Interés}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Tasas de interés,Transparencia,Paraguay}
+    \endentry
+    \entry{imf2021_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Financial Sector Assessment for Paraguay}}
+      \field{type}{techreport}
+      \field{year}{2021}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Estabilidad financiera,Sistema bancario,Paraguay}
+    \endentry
+    \entry{imf2024_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Metas de inflación,Política monetaria,Estabilidad de precios,Paraguay}
+    \endentry
+    \entry{imf2024_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{3}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Metas de inflación,Flexibilidad cambiaria,Paraguay}
+    \endentry
+    \entry{garcia2020_p12}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=70fa1b776bd13415d9963991d6063cca}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{fullhash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{bibnamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authorbibnamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authornamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authorfullhash}{70fa1b776bd13415d9963991d6063cca}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Análisis Monetario}
+      \field{title}{{Cambios en la tasa de interés de referencia y liquidez}}
+      \field{year}{2020}
+      \field{pages}{12}
+      \range{pages}{1}
+      \keyw{Política monetaria,Tasa de interés,Liquidez,Depósitos}
+    \endentry
+    \entry{hernandezsampieri2020_p14}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d8f5a042e754973b2979b2e49ef311dc}{%
+           family={Hernández\bibnamedelima Sampieri},
+           familyi={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill Interamericana}%
+      }
+      \strng{namehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{fullhash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{bibnamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authorbibnamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authornamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authorfullhash}{d8f5a042e754973b2979b2e49ef311dc}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Metodología de la investigación}}
+      \field{year}{2020}
+      \field{pages}{14}
+      \range{pages}{1}
+      \keyw{Método deductivo,Teorías,Hipótesis}
+    \endentry
+    \entry{sampieri2014_p37}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d8f5a042e754973b2979b2e49ef311dc}{%
+           family={Hernández\bibnamedelima Sampieri},
+           familyi={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2968c34316c71955de6818b3f8a6861a}{%
+           family={Fernández\bibnamedelima Collado},
+           familyi={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b0283e93632d305a510f5de2af82a7f}{%
+           family={Baptista\bibnamedelima Lucio},
+           familyi={B\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill Interamericana}%
+      }
+      \strng{namehash}{51e82866760689317872bdcb211bbb12}
+      \strng{fullhash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{bibnamehash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{authorbibnamehash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{authornamehash}{51e82866760689317872bdcb211bbb12}
+      \strng{authorfullhash}{d79521c08a6d7038089dba23f380c81f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Metodología de la investigación}}
+      \field{year}{2014}
+      \field{pages}{37}
+      \range{pages}{1}
+      \keyw{Investigación cuantitativa,Análisis estadístico,Metodología}
+    \endentry
+    \entry{hoy2024_paragraph2}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6368f56d1df8d902154a227d8d728560}{%
+           family={Hoy},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{fullhash}{6368f56d1df8d902154a227d8d728560}
+      \strng{bibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorbibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authornamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorfullhash}{6368f56d1df8d902154a227d8d728560}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Hoy}
+      \field{title}{{Perspectivas económicas de Paraguay en América del Sur}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Proyecciones,Paraguay}
+    \endentry
+    \entry{hoy2024_paragraph3}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6368f56d1df8d902154a227d8d728560}{%
+           family={Hoy},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{fullhash}{6368f56d1df8d902154a227d8d728560}
+      \strng{bibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorbibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authornamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorfullhash}{6368f56d1df8d902154a227d8d728560}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Hoy}
+      \field{title}{{Perspectivas económicas de Paraguay en América del Sur}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Proyecciones,América Latina}
+    \endentry
+    \entry{fmi2016_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0bc2acda105bc09d98470a8cbb5a24f7}{%
+           family={Internacional},
+           familyi={I\bibinitperiod},
+           given={Fondo\bibnamedelima Monetario},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {FMI}%
+      }
+      \strng{namehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{fullhash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{bibnamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authorbibnamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authornamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authorfullhash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2016}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Paraguay,Macroeconomía,Estabilidad financiera}
+    \endentry
+    \entry{ip2020_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a12a3079e14ced46e69ba52b8a90b21a}{%
+           family={IP},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{fullhash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{bibnamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authorbibnamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authornamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authorfullhash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Agencia IP}
+      \field{title}{{Medidas de liquidez adoptadas por el BCP}}
+      \field{year}{2020}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Liquidez,Políticas monetarias,Paraguay}
+    \endentry
+    \entry{agenciaip2015}{article}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=7876cc675e2850939431a91cba3c5b1c}{%
+           family={IP},
+           familyi={I\bibinitperiod},
+           given={Agencia},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{fullhash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{bibnamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authorbibnamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authornamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authorfullhash}{7876cc675e2850939431a91cba3c5b1c}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Agencia IP}
+      \field{title}{{Reforma bancaria reduce comisiones en Paraguay}}
+      \field{year}{2015}
+      \keyw{Reforma bancaria,Comisiones,Paraguay}
+    \endentry
+    \entry{kruskovic2022_p5}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f90283ce658cc153cb387349777a9921}{%
+           family={Krušković},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f90283ce658cc153cb387349777a9921}
+      \strng{fullhash}{f90283ce658cc153cb387349777a9921}
+      \strng{bibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorbibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authornamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorfullhash}{f90283ce658cc153cb387349777a9921}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios de Economía Internacional}
+      \field{title}{{Estrategias de intervención cambiaria en economías emergentes}}
+      \field{year}{2022}
+      \field{pages}{5}
+      \range{pages}{1}
+      \keyw{Intervención cambiaria,Depreciación,Inflación}
+    \endentry
+    \entry{kruskovic2022_p6}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f90283ce658cc153cb387349777a9921}{%
+           family={Krušković},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f90283ce658cc153cb387349777a9921}
+      \strng{fullhash}{f90283ce658cc153cb387349777a9921}
+      \strng{bibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorbibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authornamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorfullhash}{f90283ce658cc153cb387349777a9921}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios de Economía Internacional}
+      \field{title}{{Estrategias de intervención cambiaria en economías emergentes}}
+      \field{year}{2022}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Reservas internacionales,Estabilidad financiera,Política monetaria}
+    \endentry
+    \entry{lopez2019_p45}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=173ae57bfb931c92a1d61a2ef68f8937}{%
+           family={López},
+           familyi={L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{fullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{bibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorbibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authornamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorfullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios Bancarios Latinoamericanos}
+      \field{title}{{Ajustes en las tasas pasivas ante cambios en la política monetaria}}
+      \field{year}{2019}
+      \field{pages}{45}
+      \range{pages}{1}
+      \keyw{Tasas pasivas,Política monetaria,Captación de depósitos}
+    \endentry
+    \entry{lopez2019_p48}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=173ae57bfb931c92a1d61a2ef68f8937}{%
+           family={López},
+           familyi={L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{fullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{bibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorbibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authornamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorfullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios Bancarios Latinoamericanos}
+      \field{title}{{Ajustes en las tasas pasivas ante cambios en la política monetaria}}
+      \field{year}{2019}
+      \field{pages}{48}
+      \range{pages}{1}
+      \keyw{Tasas pasivas,Inflación,Captación de depósitos}
+    \endentry
+    \entry{martinez2021_p23}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6af76475493096b3ab27c0b4f3a286e0}{%
+           family={Martínez},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{fullhash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{bibnamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authorbibnamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authornamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authorfullhash}{6af76475493096b3ab27c0b4f3a286e0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Economía Emergente}
+      \field{title}{{Efectos de la dolarización en la transmisión de la política monetaria}}
+      \field{year}{2021}
+      \field{pages}{23}
+      \range{pages}{1}
+      \keyw{Dolarización,Política monetaria,Tasas pasivas,Bancos}
+    \endentry
+    \entry{banco_mundial_sf_paragraph1}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a5bc59990f96d2985edda9e152f406f2}{%
+           family={Mundial},
+           familyi={M\bibinitperiod},
+           given={Banco},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Banco Mundial}%
+      }
+      \strng{namehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{fullhash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{bibnamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authorbibnamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authornamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authorfullhash}{a5bc59990f96d2985edda9e152f406f2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Crecimiento Económico en Paraguay}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Paraguay,Políticas macroeconómicas}
+    \endentry
+    \entry{lanacion2015_p6}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6f1f4f31b43340e54f1a7537d90dfa}{%
+           family={Nación},
+           familyi={N\bibinitperiod},
+           given={La},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{fullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{bibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorbibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authornamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorfullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{La Nación}
+      \field{title}{{Transparencia en comisiones bancarias}}
+      \field{year}{2015}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Regulación bancaria,Comisiones,Paraguay}
+    \endentry
+    \entry{lanacion2024_paragraph1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6f1f4f31b43340e54f1a7537d90dfa}{%
+           family={Nación},
+           familyi={N\bibinitperiod},
+           given={La},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{fullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{bibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorbibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authornamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorfullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{La Nación}
+      \field{title}{{Proyecciones de crecimiento para Paraguay en 2024}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,PIB,Paraguay}
+    \endentry
+    \entry{sneddonlittle_romano2008_p10}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e159fb0a2d870e681b4e973fa36f93c4}{%
+           family={Sneddon-Little},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e9a17d9280c44b902469da440ca209}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{fullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{bibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorbibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authornamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorfullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Política Económica}
+      \field{title}{{Transparencia y credibilidad en la política monetaria}}
+      \field{year}{2008}
+      \field{pages}{10}
+      \range{pages}{1}
+      \keyw{Transparencia,Credibilidad,Política monetaria}
+    \endentry
+    \entry{sneddonlittle_romano2008_p11}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e159fb0a2d870e681b4e973fa36f93c4}{%
+           family={Sneddon-Little},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e9a17d9280c44b902469da440ca209}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{fullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{bibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorbibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authornamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorfullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Política Económica}
+      \field{title}{{Transparencia y credibilidad en la política monetaria}}
+      \field{year}{2008}
+      \field{pages}{11}
+      \range{pages}{1}
+      \keyw{Transparencia,Expectativas,Inflación}
+    \endentry
+    \entry{economiavirtual2015}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6765b6800bff796d0db8dfa0f0e570d8}{%
+           family={Virtual},
+           familyi={V\bibinitperiod},
+           given={Economía},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{fullhash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{bibnamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authorbibnamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authornamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authorfullhash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economía Virtual}
+      \field{title}{{Reducción de ítems bancarios en Paraguay}}
+      \field{year}{2015}
+      \keyw{Comisiones bancarias,Transparencia,Paraguay}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{barreto_chung2024_p15}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b0f66bef7cc1e16d53c81ee191b1fc98}{%
+           family={Barreto},
+           familyi={B\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd8b08a86da1bd5b65be2b54ddae7e95}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{fullhash}{caf04a366096149527406c7b452f6ad9}
+      \strng{bibnamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authorbibnamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authornamehash}{caf04a366096149527406c7b452f6ad9}
+      \strng{authorfullhash}{caf04a366096149527406c7b452f6ad9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economía Regional y Desarrollo Social}
+      \field{title}{{Inclusión financiera y acceso al crédito en países en desarrollo}}
+      \field{year}{2024}
+      \field{pages}{15}
+      \range{pages}{1}
+      \keyw{Inclusión financiera,Políticas públicas,Tasas de interés,Captación de depósitos}
+    \endentry
+    \entry{bcp2020_p14}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=870bdaa9db65e784f40c7af06d1ee31c}{%
+           family={BCP},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{fullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{bibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorbibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authornamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorfullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Capital Bancario y Solvencia Financiera}}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \field{pages}{14}
+      \range{pages}{1}
+      \keyw{Capital bancario,Basilea III,Paraguay}
+    \endentry
+    \entry{bcp2020_p18}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=870bdaa9db65e784f40c7af06d1ee31c}{%
+           family={BCP},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{fullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{bibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorbibnamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authornamehash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \strng{authorfullhash}{870bdaa9db65e784f40c7af06d1ee31c}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Capital Bancario y Solvencia Financiera}}
+      \field{type}{techreport}
+      \field{year}{2020}
+      \field{pages}{18}
+      \range{pages}{1}
+      \keyw{Capital bancario,Contagio financiero,Paraguay}
+    \endentry
+    \entry{boccia-galiano2024_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=06516a122f842948c5f8c1c1bf1935de}{%
+           family={Boccia-Galiano},
+           familyi={B\bibinithyphendelim G\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Banco Central del Paraguay}%
+      }
+      \strng{namehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{fullhash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{bibnamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authorbibnamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authornamehash}{06516a122f842948c5f8c1c1bf1935de}
+      \strng{authorfullhash}{06516a122f842948c5f8c1c1bf1935de}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Determinantes Macroeconómicos en la Economía Paraguaya}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Paraguay,Determinantes macroeconómicos,PIB,Gasto social}
+    \endentry
+    \entry{abccolor2019_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Flexibilización del encaje legal para sectores productivos}}
+      \field{year}{2019}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Encaje legal,Sectores productivos,Paraguay}
+    \endentry
+    \entry{abccolor2023_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Aumento de capital bancario en Paraguay para 2023}}
+      \field{year}{2023}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Capital bancario,IPC,Paraguay}
+    \endentry
+    \entry{abccolor2024_p2}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1d5169ebe458603435764ac1bb486d5e}{%
+           family={Color},
+           familyi={C\bibinitperiod},
+           given={ABC},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{fullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{bibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorbibnamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authornamehash}{1d5169ebe458603435764ac1bb486d5e}
+      \strng{authorfullhash}{1d5169ebe458603435764ac1bb486d5e}
+      \field{extraname}{3}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ABC Color}
+      \field{title}{{Reajuste de capital bancario para 2024}}
+      \field{year}{2024}
+      \field{pages}{2}
+      \range{pages}{1}
+      \keyw{Capital bancario,Ajuste anual,Paraguay}
+    \endentry
+    \entry{repositorio_bcp2011_p6}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {BCP}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{1}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Modificación de las Normas de Clasificación de Activos y Riesgos Crediticios}}
+      \field{type}{techreport}
+      \field{year}{2011}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Riesgos crediticios,Clasificación de activos,Regulación financiera}
+    \endentry
+    \entry{berke2022_p2}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {berke.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{2}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Transparencia Informativa para Otorgantes de Créditos}}
+      \field{type}{techreport}
+      \field{year}{2022}
+      \field{pages}{2}
+      \range{pages}{1}
+      \keyw{Transparencia,Otorgantes de créditos,Protección al consumidor}
+    \endentry
+    \entry{baselegal2023_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {baselegal.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{3}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Burós de Información Crediticia}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Burós de crédito,Protección de datos,Sistema financiero}
+    \endentry
+    \entry{repositorio_bcp2023_p10}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {repositorio.bcp.gov.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{4}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de los Sistemas de Pagos del Paraguay (SIPAP)}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{10}
+      \range{pages}{1}
+      \keyw{SIPAP,Modernización,Inclusión financiera}
+    \endentry
+    \entry{baselegal2023_p1}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8daf6b1c3643ef63fef4a6fe95698b81}{%
+           family={Paraguay},
+           familyi={P\bibinitperiod},
+           given={Banco\bibnamedelima Central},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={del},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {baselegal.com.py}%
+      }
+      \strng{namehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{fullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{bibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorbibnamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authornamehash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \strng{authorfullhash}{8daf6b1c3643ef63fef4a6fe95698b81}
+      \field{extraname}{5}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Reglamento de Tasas de Interés}}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Tasas de interés,Transparencia,Paraguay}
+    \endentry
+    \entry{imf2021_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{1}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Financial Sector Assessment for Paraguay}}
+      \field{type}{techreport}
+      \field{year}{2021}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Estabilidad financiera,Sistema bancario,Paraguay}
+    \endentry
+    \entry{imf2024_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{2}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Metas de inflación,Política monetaria,Estabilidad de precios,Paraguay}
+    \endentry
+    \entry{imf2024_p7}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=023bcbebe90033089f2be1d5fe74f424}{%
+           family={Fund},
+           familyi={F\bibinitperiod},
+           given={International\bibnamedelima Monetary},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {IMF}%
+      }
+      \strng{namehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{fullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{bibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorbibnamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authornamehash}{023bcbebe90033089f2be1d5fe74f424}
+      \strng{authorfullhash}{023bcbebe90033089f2be1d5fe74f424}
+      \field{extraname}{3}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \field{pages}{7}
+      \range{pages}{1}
+      \keyw{Metas de inflación,Flexibilidad cambiaria,Paraguay}
+    \endentry
+    \entry{garcia2020_p12}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=70fa1b776bd13415d9963991d6063cca}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{fullhash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{bibnamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authorbibnamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authornamehash}{70fa1b776bd13415d9963991d6063cca}
+      \strng{authorfullhash}{70fa1b776bd13415d9963991d6063cca}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Análisis Monetario}
+      \field{title}{{Cambios en la tasa de interés de referencia y liquidez}}
+      \field{year}{2020}
+      \field{pages}{12}
+      \range{pages}{1}
+      \keyw{Política monetaria,Tasa de interés,Liquidez,Depósitos}
+    \endentry
+    \entry{hernandezsampieri2020_p14}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d8f5a042e754973b2979b2e49ef311dc}{%
+           family={Hernández\bibnamedelima Sampieri},
+           familyi={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill Interamericana}%
+      }
+      \strng{namehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{fullhash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{bibnamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authorbibnamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authornamehash}{d8f5a042e754973b2979b2e49ef311dc}
+      \strng{authorfullhash}{d8f5a042e754973b2979b2e49ef311dc}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Metodología de la investigación}}
+      \field{year}{2020}
+      \field{pages}{14}
+      \range{pages}{1}
+      \keyw{Método deductivo,Teorías,Hipótesis}
+    \endentry
+    \entry{sampieri2014_p37}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d8f5a042e754973b2979b2e49ef311dc}{%
+           family={Hernández\bibnamedelima Sampieri},
+           familyi={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2968c34316c71955de6818b3f8a6861a}{%
+           family={Fernández\bibnamedelima Collado},
+           familyi={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b0283e93632d305a510f5de2af82a7f}{%
+           family={Baptista\bibnamedelima Lucio},
+           familyi={B\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill Interamericana}%
+      }
+      \strng{namehash}{51e82866760689317872bdcb211bbb12}
+      \strng{fullhash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{bibnamehash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{authorbibnamehash}{d79521c08a6d7038089dba23f380c81f}
+      \strng{authornamehash}{51e82866760689317872bdcb211bbb12}
+      \strng{authorfullhash}{d79521c08a6d7038089dba23f380c81f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Metodología de la investigación}}
+      \field{year}{2014}
+      \field{pages}{37}
+      \range{pages}{1}
+      \keyw{Investigación cuantitativa,Análisis estadístico,Metodología}
+    \endentry
+    \entry{hoy2024_paragraph2}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6368f56d1df8d902154a227d8d728560}{%
+           family={Hoy},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{fullhash}{6368f56d1df8d902154a227d8d728560}
+      \strng{bibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorbibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authornamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorfullhash}{6368f56d1df8d902154a227d8d728560}
+      \field{extraname}{1}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Hoy}
+      \field{title}{{Perspectivas económicas de Paraguay en América del Sur}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Proyecciones,Paraguay}
+    \endentry
+    \entry{hoy2024_paragraph3}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6368f56d1df8d902154a227d8d728560}{%
+           family={Hoy},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{fullhash}{6368f56d1df8d902154a227d8d728560}
+      \strng{bibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorbibnamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authornamehash}{6368f56d1df8d902154a227d8d728560}
+      \strng{authorfullhash}{6368f56d1df8d902154a227d8d728560}
+      \field{extraname}{2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Hoy}
+      \field{title}{{Perspectivas económicas de Paraguay en América del Sur}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Proyecciones,América Latina}
+    \endentry
+    \entry{fmi2016_p3}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0bc2acda105bc09d98470a8cbb5a24f7}{%
+           family={Internacional},
+           familyi={I\bibinitperiod},
+           given={Fondo\bibnamedelima Monetario},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {FMI}%
+      }
+      \strng{namehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{fullhash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{bibnamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authorbibnamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authornamehash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \strng{authorfullhash}{0bc2acda105bc09d98470a8cbb5a24f7}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perspectivas económicas para América Latina}}
+      \field{type}{techreport}
+      \field{year}{2016}
+      \field{pages}{3}
+      \range{pages}{1}
+      \keyw{Paraguay,Macroeconomía,Estabilidad financiera}
+    \endentry
+    \entry{ip2020_p1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a12a3079e14ced46e69ba52b8a90b21a}{%
+           family={IP},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{fullhash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{bibnamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authorbibnamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authornamehash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \strng{authorfullhash}{a12a3079e14ced46e69ba52b8a90b21a}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Agencia IP}
+      \field{title}{{Medidas de liquidez adoptadas por el BCP}}
+      \field{year}{2020}
+      \field{pages}{1}
+      \range{pages}{1}
+      \keyw{Liquidez,Políticas monetarias,Paraguay}
+    \endentry
+    \entry{agenciaip2015}{article}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=7876cc675e2850939431a91cba3c5b1c}{%
+           family={IP},
+           familyi={I\bibinitperiod},
+           given={Agencia},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{fullhash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{bibnamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authorbibnamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authornamehash}{7876cc675e2850939431a91cba3c5b1c}
+      \strng{authorfullhash}{7876cc675e2850939431a91cba3c5b1c}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Agencia IP}
+      \field{title}{{Reforma bancaria reduce comisiones en Paraguay}}
+      \field{year}{2015}
+      \keyw{Reforma bancaria,Comisiones,Paraguay}
+    \endentry
+    \entry{kruskovic2022_p5}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f90283ce658cc153cb387349777a9921}{%
+           family={Krušković},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f90283ce658cc153cb387349777a9921}
+      \strng{fullhash}{f90283ce658cc153cb387349777a9921}
+      \strng{bibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorbibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authornamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorfullhash}{f90283ce658cc153cb387349777a9921}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios de Economía Internacional}
+      \field{title}{{Estrategias de intervención cambiaria en economías emergentes}}
+      \field{year}{2022}
+      \field{pages}{5}
+      \range{pages}{1}
+      \keyw{Intervención cambiaria,Depreciación,Inflación}
+    \endentry
+    \entry{kruskovic2022_p6}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f90283ce658cc153cb387349777a9921}{%
+           family={Krušković},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f90283ce658cc153cb387349777a9921}
+      \strng{fullhash}{f90283ce658cc153cb387349777a9921}
+      \strng{bibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorbibnamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authornamehash}{f90283ce658cc153cb387349777a9921}
+      \strng{authorfullhash}{f90283ce658cc153cb387349777a9921}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios de Economía Internacional}
+      \field{title}{{Estrategias de intervención cambiaria en economías emergentes}}
+      \field{year}{2022}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Reservas internacionales,Estabilidad financiera,Política monetaria}
+    \endentry
+    \entry{lopez2019_p45}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=173ae57bfb931c92a1d61a2ef68f8937}{%
+           family={López},
+           familyi={L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{fullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{bibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorbibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authornamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorfullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios Bancarios Latinoamericanos}
+      \field{title}{{Ajustes en las tasas pasivas ante cambios en la política monetaria}}
+      \field{year}{2019}
+      \field{pages}{45}
+      \range{pages}{1}
+      \keyw{Tasas pasivas,Política monetaria,Captación de depósitos}
+    \endentry
+    \entry{lopez2019_p48}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=173ae57bfb931c92a1d61a2ef68f8937}{%
+           family={López},
+           familyi={L\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{fullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{bibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorbibnamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authornamehash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \strng{authorfullhash}{173ae57bfb931c92a1d61a2ef68f8937}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Estudios Bancarios Latinoamericanos}
+      \field{title}{{Ajustes en las tasas pasivas ante cambios en la política monetaria}}
+      \field{year}{2019}
+      \field{pages}{48}
+      \range{pages}{1}
+      \keyw{Tasas pasivas,Inflación,Captación de depósitos}
+    \endentry
+    \entry{martinez2021_p23}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6af76475493096b3ab27c0b4f3a286e0}{%
+           family={Martínez},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{fullhash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{bibnamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authorbibnamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authornamehash}{6af76475493096b3ab27c0b4f3a286e0}
+      \strng{authorfullhash}{6af76475493096b3ab27c0b4f3a286e0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Economía Emergente}
+      \field{title}{{Efectos de la dolarización en la transmisión de la política monetaria}}
+      \field{year}{2021}
+      \field{pages}{23}
+      \range{pages}{1}
+      \keyw{Dolarización,Política monetaria,Tasas pasivas,Bancos}
+    \endentry
+    \entry{banco_mundial_sf_paragraph1}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a5bc59990f96d2985edda9e152f406f2}{%
+           family={Mundial},
+           familyi={M\bibinitperiod},
+           given={Banco},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Banco Mundial}%
+      }
+      \strng{namehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{fullhash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{bibnamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authorbibnamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authornamehash}{a5bc59990f96d2985edda9e152f406f2}
+      \strng{authorfullhash}{a5bc59990f96d2985edda9e152f406f2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Informe de Crecimiento Económico en Paraguay}}
+      \field{type}{techreport}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,Paraguay,Políticas macroeconómicas}
+    \endentry
+    \entry{lanacion2015_p6}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6f1f4f31b43340e54f1a7537d90dfa}{%
+           family={Nación},
+           familyi={N\bibinitperiod},
+           given={La},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{fullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{bibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorbibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authornamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorfullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{La Nación}
+      \field{title}{{Transparencia en comisiones bancarias}}
+      \field{year}{2015}
+      \field{pages}{6}
+      \range{pages}{1}
+      \keyw{Regulación bancaria,Comisiones,Paraguay}
+    \endentry
+    \entry{lanacion2024_paragraph1}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9a6f1f4f31b43340e54f1a7537d90dfa}{%
+           family={Nación},
+           familyi={N\bibinitperiod},
+           given={La},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{fullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{bibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorbibnamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authornamehash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \strng{authorfullhash}{9a6f1f4f31b43340e54f1a7537d90dfa}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{La Nación}
+      \field{title}{{Proyecciones de crecimiento para Paraguay en 2024}}
+      \field{year}{2024}
+      \keyw{Crecimiento económico,PIB,Paraguay}
+    \endentry
+    \entry{sneddonlittle_romano2008_p10}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e159fb0a2d870e681b4e973fa36f93c4}{%
+           family={Sneddon-Little},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e9a17d9280c44b902469da440ca209}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{fullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{bibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorbibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authornamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorfullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Política Económica}
+      \field{title}{{Transparencia y credibilidad en la política monetaria}}
+      \field{year}{2008}
+      \field{pages}{10}
+      \range{pages}{1}
+      \keyw{Transparencia,Credibilidad,Política monetaria}
+    \endentry
+    \entry{sneddonlittle_romano2008_p11}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e159fb0a2d870e681b4e973fa36f93c4}{%
+           family={Sneddon-Little},
+           familyi={S\bibinithyphendelim L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38e9a17d9280c44b902469da440ca209}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{fullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{bibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorbibnamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authornamehash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \strng{authorfullhash}{534775d4e0f637c85ae00ab9ea5dc178}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista de Política Económica}
+      \field{title}{{Transparencia y credibilidad en la política monetaria}}
+      \field{year}{2008}
+      \field{pages}{11}
+      \range{pages}{1}
+      \keyw{Transparencia,Expectativas,Inflación}
+    \endentry
+    \entry{economiavirtual2015}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6765b6800bff796d0db8dfa0f0e570d8}{%
+           family={Virtual},
+           familyi={V\bibinitperiod},
+           given={Economía},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{fullhash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{bibnamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authorbibnamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authornamehash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \strng{authorfullhash}{6765b6800bff796d0db8dfa0f0e570d8}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economía Virtual}
+      \field{title}{{Reducción de ítems bancarios en Paraguay}}
+      \field{year}{2015}
+      \keyw{Comisiones bancarias,Transparencia,Paraguay}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

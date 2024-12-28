@@ -1,10 +1,10 @@
 \documentclass[12pt]{article}
-\input{Preambulo/APA7E.tex}
 \input{Preambulo/Paquetes.tex}
 
 
 \begin{document} % Inicio del contenido del documento
 \renewcommand{\figurename}{Gráfico} % Para que el nombre sea grafico en vez de figura
+\doublespacing
 
 %% Comandos  para automatizar
 \newcommand{\titulo}{Incidencia de la evolución de la Política Monetaria en las Tasas de Interés Bancarias pasivas nominales en Paraguay
@@ -23,19 +23,26 @@
     \end{minipage}
 }
 
-% Título
+% Título y autor
 \title{\textbf{\titulo}}
 
 \author{\autor}
 
 \maketitle
+
+% Contenido de la investigación
+
 \clearpage % Salto de pagina
 \tableofcontents % Genera la tabla de contenido
+\input{Secciones/Estructura/EstructuraCompleta.tex} % Todo en cuanto antecententes, planteamiento, etc..
 
+\input{Secciones/MarcoTeorico/Resumen.tex} % Marco teorico completo
+\clearpage
+\input{Secciones/MarcoMetologico/ResumenGlobalMM.tex} % Marco metologico completo
 
-
-
-
-
-
-\end{document}
+\singlespacing % Desactiva el interlineado doble
+\printbibliography[title={Literatura}] % Bibliografia
+\clearpage
+\doublespacing
+\input{Secciones/Estructura/Contribuciones.tex}
+\end{document} % Final del documento
