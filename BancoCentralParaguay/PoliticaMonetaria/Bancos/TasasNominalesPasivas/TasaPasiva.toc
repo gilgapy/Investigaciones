@@ -1,0 +1,39 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Contexto y Realidad Local, Regional y Nacional}{4}{section.1}%
+\contentsline {section}{\numberline {2}Ámbito de Estudio}{5}{section.2}%
+\contentsline {section}{\numberline {3}Antecedentes}{5}{section.3}%
+\contentsline {section}{\numberline {4}Planteamiento del problema}{6}{section.4}%
+\contentsline {section}{\numberline {5}Formulación del Problema}{8}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Pregunta General}{8}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Preguntas Específicas}{8}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Justificación}{8}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Aporte Teórico}{8}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Aporte Metodológico}{9}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Aporte Práctico}{9}{subsection.6.3}%
+\contentsline {section}{\numberline {7}Objetivos}{10}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Objetivo General}{10}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Objetivos Específicos}{10}{subsection.7.2}%
+\contentsline {section}{\numberline {8}Hipótesis}{10}{section.8}%
+\contentsline {section}{\numberline {9}MarcoTeorico}{11}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Normas y modificaciones implementadas que más influyeron en el periodo 2011 - 2023}{11}{subsection.9.1}%
+\contentsline {subsubsection}{\numberline {9.1.1}Aumento del capital bancario}{11}{subsubsection.9.1.1}%
+\contentsline {subsubsection}{\numberline {9.1.2}Metas de inflación}{12}{subsubsection.9.1.2}%
+\contentsline {subsubsection}{\numberline {9.1.3}La reducción de los ítems bancarios}{15}{subsubsection.9.1.3}%
+\contentsline {subsubsection}{\numberline {9.1.4}Reformas de transparencia y regulación}{16}{subsubsection.9.1.4}%
+\contentsline {subsubsection}{\numberline {9.1.5}Flexibilización temporal del encaje legal}{18}{subsubsection.9.1.5}%
+\contentsline {section}{\numberline {10}Método de Investigación}{19}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Metodologia}{19}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Unidad de estudio}{19}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Población}{19}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}Muestra}{20}{subsection.10.4}%
+\contentsline {section}{\numberline {11}Métodos, técnicas y procedimientos de recogida de datos}{20}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Método}{20}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}Técnica}{20}{subsection.11.2}%
+\contentsline {paragraph}{\numberline {11.2.0.1}Fuentes oficiales:}{21}{paragraph.11.2.0.1}%
+\contentsline {subsubsection}{\numberline {11.2.1}Procedimiento para la recogida de datos}{21}{subsubsection.11.2.1}%
+\contentsline {subsubsection}{\numberline {11.2.2}Preparación para el Análisis}{21}{subsubsection.11.2.2}%
+\contentsline {subsubsection}{\numberline {11.2.3}Procedimientos para el análisis de datos}{22}{subsubsection.11.2.3}%
+\contentsline {section}{\numberline {12}Materiales y equipo}{23}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Materiales y Equipos}{23}{subsection.12.1}%
+\contentsline {subsection}{\numberline {12.2}Tablas de presupuesto}{24}{subsection.12.2}%
+\contentsline {section}{\numberline {13}Contribuciones}{26}{section.13}%
