@@ -2,7 +2,7 @@
 
 Repositorio de mis trabajos de investigación en economía, escritos en LaTeX (normas APA 7) y con los cálculos y gráficos hechos en R.
 
-**Autor:** Johnny Leonardo Oviedo Samudio
+**Autor:** Johnny Leonardo Oviedo Samudio · **ORCID:** [0009-0009-9401-1395](https://orcid.org/0009-0009-9401-1395)
 
 ## Publicaciones
 
