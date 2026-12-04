@@ -1,5 +1,5 @@
 ### Cargar datos de política monetaria
-PoliticaMonetaria <- read_excel("Politica monetaria datos estadisticos.xlsx")
+PoliticaMonetaria <- read_excel("Politica.xlsx")
 
 # Verificar la estructura del archivo
 str(PoliticaMonetaria)

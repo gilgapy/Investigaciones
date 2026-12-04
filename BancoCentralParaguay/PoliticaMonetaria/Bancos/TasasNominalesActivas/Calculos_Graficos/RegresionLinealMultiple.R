@@ -26,7 +26,6 @@ ggplot(data = datos_completos, aes(x = modelo_desarrollo$fitted.values, y = mode
   theme_minimal()
 # 2. Gráficos de Dispersión Parcial para cada predictor
 # Para realizar gráficos de dispersión parcial, necesitamos el paquete 'car'
-install.packages("car")
 library(car)
 
 # Generar gráficos de dispersión parcial
@@ -36,7 +35,7 @@ avPlots(modelo_desarrollo, ask = FALSE, main = "Gráficos de Dispersión Parcial
 
 # Leer los datos de comportamiento y política monetaria
 TasasActivas <- read_excel("comportamiento.xlsx")
-PoliticaMonetaria <- read_excel("Politica monetaria datos estadisticos.xlsx")
+PoliticaMonetaria <- read_excel("Politica.xlsx")
 
 # Combinar los datos usando la columna 'Meses'
 datos_completos <- merge(TasasActivas, PoliticaMonetaria, by = "Meses")

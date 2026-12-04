@@ -44,8 +44,11 @@ BancoCentralParaguay/PoliticaMonetaria/
 
 ## Cómo reproducirlo
 
-**Gráficos y estadística (R):** abrí los scripts de `Calculos_Graficos/` en RStudio. Primero corré `Paquetes.R`, que instala y carga `ggplot2`, `readxl`, `lubridate`, `gridExtra` y `car`. Después corré los demás scripts, que leen los datos de los archivos `.xlsx` de la misma carpeta.
+**Gráficos y estadística (R):** abrí RStudio con `Calculos_Graficos/` como carpeta de trabajo. Los scripts leen `comportamiento.xlsx` (tasas de los bancos) y `Politica.xlsx` (indicadores del BCP), ambos con datos mensuales de 2011 a 2023. Corré los scripts en este orden, porque cada uno usa los datos que carga el anterior:
 
-> **Nota:** `DatosCorrelaciones.R` y `RegresionLinealMultiple.R` buscan un archivo llamado `Politica monetaria datos estadisticos.xlsx`, pero en el repositorio está guardado como `Politica.xlsx`. Renombralo, o cambiá la ruta en esos scripts, antes de correrlos.
+1. `Paquetes.R`: instala y carga `ggplot2`, `readxl`, `lubridate`, `gridExtra`, `car` y `dplyr`.
+2. `DatosComportamiento.R` y `Comportamiento.R`: comportamiento de las tasas.
+3. `DatosCorrelaciones.R` y `GraficoCorrelaciones.R`: correlaciones de Pearson y Spearman.
+4. `RegresionLinealMultiple.R`: regresión lineal múltiple para cada tasa.
 
 **Documento (LaTeX):** compilá el `.tex` principal con `latexmk -pdf`. La bibliografía usa `biblatex` con `biber`.

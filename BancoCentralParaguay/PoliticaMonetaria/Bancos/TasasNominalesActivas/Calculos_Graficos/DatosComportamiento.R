@@ -1,5 +1,5 @@
 ### Ingresar al directorio
-setwd("~//Desktop/Investigaciones/BCP/Politica monetaria/Tasa nominal activa")
+# Abrí RStudio en esta carpeta (Calculos_Graficos) o usá setwd() con tu ruta
 
 ### Leer el archivo XLSX
 TasasActivas <- read_excel("comportamiento.xlsx")
