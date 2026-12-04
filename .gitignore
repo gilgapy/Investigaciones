@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Archivos temporales de LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*-SAVE-ERROR
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
