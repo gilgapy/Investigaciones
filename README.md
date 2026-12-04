@@ -4,6 +4,10 @@ Repositorio de mis trabajos de investigación en economía, escritos en LaTeX (n
 
 **Autor:** Johnny Leonardo Oviedo Samudio
 
+## Publicaciones
+
+- **Beyond the founder's contacts: An agent-based model of entrepreneurial network transformation** (2026). *DecisionTech Review*, 6(1). Con J. D. Blandon Lacera y G.-D. Romero-Larramendia. [doi.org/10.47909/dtr.43](https://doi.org/10.47909/dtr.43)
+
 ## Contenido
 
 ### Banco Central del Paraguay: política monetaria y tasas de interés
